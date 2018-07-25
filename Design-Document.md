@@ -22,16 +22,20 @@ Photo View Controller - to open the camera
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-- code the camera 
+- code the camera and give it its own separate page
 - map out the storyboards
-- add simple buttons
 - create the photo library
+- add simple buttons (camera button, take photo button, swap camera button, random borders on/off button, library button, back to the camera button, delete button, save button)
+- add to where if you click on a photo in the library, it pulls it up and enlarges it
 ​
 ## Week 5 - Finish Features
+- design the borders
+- add date to the borders
+- add filters and grain over the photo
+- connect the border to being placed on the photo 
 - color palette
 - app name
-- design the borders
-- connect the border to being placed on the photo 
+- maybe the option to upload your own photo
 
 ​
 ## Week 6 - Polish
