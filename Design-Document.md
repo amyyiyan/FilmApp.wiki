@@ -9,6 +9,7 @@ A user opens the app and is brought to the camera. From here, the user takes a p
 # Technical
 ## Models
 Core data (for storing photos)
+using Core Image
 ​
 ## Views
 Photos to come
