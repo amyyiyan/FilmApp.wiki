@@ -25,13 +25,14 @@ Photo View Controller - to open the camera
 - code the camera 
 - map out the storyboards
 - add simple buttons
-- design the borders
 - create the photo library
 ​
 ## Week 5 - Finish Features
 - color palette
 - app name
-- connect the border to being placed on the photo
+- design the borders
+- connect the border to being placed on the photo 
+
 ​
 ## Week 6 - Polish
 - make sure functionalities are running smoothly
