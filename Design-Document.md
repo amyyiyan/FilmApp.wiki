@@ -27,6 +27,7 @@ Photo View Controller - to open the camera
 - create the photo library
 - add simple buttons (camera button, take photo button, swap camera button, random borders on/off button, library button, back to the camera button, delete button, save button)
 - add to where if you click on a photo in the library, it pulls it up and enlarges it
+- add select options so user can delete photos from their library
 ​
 ## Week 5 - Finish Features
 - design the borders
