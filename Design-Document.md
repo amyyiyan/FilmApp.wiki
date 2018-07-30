@@ -30,15 +30,17 @@ Photo View Controller - to open the camera
 - add select options so user can delete photos from their library
 ​
 ## Week 5 - Finish Features
+- select/delete button
+- click the photo and it enlarges it on a new screen
+- fix the lag
+- format/design the front page
 - design the borders
-- add date to the borders
+- add date to the borders???
 - add filters and grain over the photo
 - connect the border to being placed on the photo 
 - color palette
 - app name
-- maybe the option to upload your own photo
 
-​
 ## Week 6 - Polish
 - make sure functionalities are running smoothly
 - constraints are correct
